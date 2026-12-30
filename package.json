@@ -14,7 +14,7 @@
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^7.3.11",
     "@mui/material": "^7.3.11",
-    "firebase": "^12.19.0",
+    "firebase": "^13.5.1",
     "firebase-admin": "^14.5.0",
     "google-auth-library": "^10.9.1",
     "next": "14.2.15",
